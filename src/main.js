@@ -66,7 +66,7 @@ gsap.timeline()
 
   
 
-  .to(".cta", { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, "+=3.2");
+  .to(".cta", { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, "+=.2");
 
 // Scroll-triggered section reveals // THis is a fade in
 gsap.utils.toArray(".section").forEach((section) => {

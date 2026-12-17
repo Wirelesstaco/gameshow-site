@@ -5,9 +5,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gameshow! Gameshow! Gameshow! </title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_drop_down_circle" />
@@ -22,20 +25,45 @@
       <source data-src="/videos/show-promo_720.mp4" type="video/mp4" media="(min-width: 700px)">
       <source data-src="/videos/show-promo_480.mp4" type="video/mp4">
     </video>
-    <div class="title">
-      <h1 class="title1">Gameshow!</h1>
-      <h1 class="title2">Gameshow!</h1>
-      <h1 class="title3">Gameshow!</h1>
-
-
-    </div>
-    <a class="cta" href="#video"> <span class="material-symbols-outlined">
+    <!-- Title styled after the hand-painted GAME SHOW! sign -->
+    <h1 class="title sign" aria-label="Gameshow! Gameshow! Gameshow!">
+      <span class="sign-block title1" aria-hidden="true">
+        <span class="sign-word"><span><i>G</i></span><span><i>A</i></span><span><i>M</i></span><span><i>E</i></span></span>
+        <span class="sign-word"><span><i>S</i></span><span><i>H</i></span><span><i>O</i></span><span><i>W</i></span><span><i>!</i></span></span>
+      </span>
+      <span class="sign-block title2" aria-hidden="true">
+        <span class="sign-word"><span><i>G</i></span><span><i>A</i></span><span><i>M</i></span><span><i>E</i></span></span>
+        <span class="sign-word"><span><i>S</i></span><span><i>H</i></span><span><i>O</i></span><span><i>W</i></span><span><i>!</i></span></span>
+      </span>
+      <span class="sign-block title3" aria-hidden="true">
+        <span class="sign-word"><span><i>G</i></span><span><i>A</i></span><span><i>M</i></span><span><i>E</i></span></span>
+        <span class="sign-word"><span><i>S</i></span><span><i>H</i></span><span><i>O</i></span><span><i>W</i></span><span><i>!</i></span></span>
+      </span>
+    </h1>
+    <a class="cta" href="#shows" aria-label="Scroll to upcoming shows">
+      <span class="material-symbols-outlined">
         arrow_drop_down_circle
       </span></a>
 
   </header>
 
   <main>
+    <section class="section shows-section" id="shows">
+      <h2>Shows Coming Soon</h2>
+      <ul class="show-list">
+        <!-- To add a show, copy an <li class="show"> block.
+             When tickets go on sale, replace the "Tickets Soon" span with:
+             <a class="ticket-btn" href="https://YOUR-TICKET-LINK" target="_blank" rel="noopener">Get Tickets</a> -->
+        <li class="show">
+          <div class="show-info">
+            <span class="show-date">Late January</span>
+            <span class="show-city">NYC</span>
+          </div>
+          <span class="ticket-btn is-soon">Tickets Soon</span>
+        </li>
+      </ul>
+    </section>
+
     <section class="section video-section" id="video">
 
       <div class="video-wrapper">
@@ -91,6 +119,7 @@
           <img src="/img/activist-kitchen.jpg" alt="">
           <img src="/img/poems.jpg" alt="">
           <img src="/img/joe-point.jpg" alt="Man pointing at audience">
+          <img src="/img/joe-sign.jpg" alt="Host holding the Game Show! Game Show! Game Show! sign">
 
         </div>
       </div>
@@ -120,14 +149,6 @@
         <p class="form-status" id="formStatus"></p>
       </form>
     </section>
-
-    <!--<section class="section" id="schedule">
-      <h2>Upcoming Events</h2>
-      <ul class="list">
-        <li>October 30th – Los Angeles </li>
-        <li>November 12th – New York </li>
-      </ul>
-    </section>-->
   </main>
 
   <footer class="footer">

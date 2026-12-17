@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Redirect for team1 and teamone
+RewriteCond %{HTTP_HOST} ^team1\. [NC,OR]
+RewriteCond %{HTTP_HOST} ^teamone\. [NC]
+RewriteRule ^(.*)$ https://gameshow-server-86ab7faa2bf3.herokuapp.com/?room=team1 [L,R=301]
+
+# Redirect for team2 and teamtwo
+RewriteCond %{HTTP_HOST} ^team2\. [NC,OR]
+RewriteCond %{HTTP_HOST} ^teamtwo\. [NC]
+RewriteRule ^(.*)$ https://gameshow-server-86ab7faa2bf3.herokuapp.com/?room=team2 [L,R=301]
